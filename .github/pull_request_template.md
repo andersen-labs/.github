@@ -1,18 +1,14 @@
-## Qué cambia
+## What
 
-<!-- Una o dos frases. -->
+## Why
 
-## Por qué
+Closes #
 
-<!-- Problema que resuelve o issue relacionado (Closes #...). -->
+## Tested
 
-## Cómo se ha probado
+## Checklist
 
-<!-- Simulación, pruebas, entorno usado. -->
-
-## Comprobaciones
-
-- [ ] Sin secretos ni datos personales
-- [ ] Rutas relativas
-- [ ] Si escribe en un sistema, tiene simulación y vuelta atrás
-- [ ] README actualizado si cambia el uso
+- [ ] No secrets or personal data
+- [ ] Relative paths
+- [ ] Dry-run & rollback if it writes
+- [ ] README updated

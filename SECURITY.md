@@ -1,6 +1,7 @@
-# Política de seguridad
+# Security
 
-Si encuentras una vulnerabilidad en cualquier repositorio de Andersen Labs, no abras un issue público.
-Escribe a cyber@es.andersen.com con una descripción, los pasos para reproducirla y el repositorio afectado.
+Found a vulnerability? Don't open a public issue.
 
-Respondemos en un plazo de cinco días laborables.
+↗ [cyber@es.andersen.com](mailto:cyber@es.andersen.com)
+
+Include the repository, what you found and how to reproduce it. Reply within 5 business days.
