@@ -1,9 +1,9 @@
 <p align="center"><img src="assets/banner.svg?v=3" width="100%" alt="Andersen Labs"></p>
 
 <p align="center">
-  <img src="assets/automation.svg?v=3" width="32%" alt="Automation">
-  <img src="assets/cybersecurity.svg?v=3" width="32%" alt="Cybersecurity">
-  <img src="assets/tooling.svg?v=3" width="32%" alt="Tooling">
+  <img src="assets/automation.svg?v=4" width="32%" alt="Automation">
+  <img src="assets/cybersecurity.svg?v=4" width="32%" alt="Cybersecurity">
+  <img src="assets/tooling.svg?v=4" width="32%" alt="Tooling">
 </p>
 
 <p align="center"><img src="assets/divider.svg?v=3" width="100%"></p>
