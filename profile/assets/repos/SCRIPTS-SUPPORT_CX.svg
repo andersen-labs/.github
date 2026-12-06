@@ -1,22 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A0F15"/><stop offset="1" stop-color="#141E29"/></linearGradient>
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#FFFFFF" opacity=".035"/></pattern>
-    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <clipPath id="fl"><rect x="0" y="180" width="1200" height="40"/></clipPath>
-    <style>.m{font-family:'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace}
-    .blink{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B2836"/><stop offset="1" stop-color="#0E151D"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0 H0 V32" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/></pattern>
+    <filter id="glow" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <rect width="1200" height="220" fill="url(#bg)"/>
-  <g clip-path="url(#fl)" stroke="#AB0E1E" stroke-opacity=".4"><line x1="0" y1="188" x2="1200" y2="188"/><line x1="0" y1="200" x2="1200" y2="200"/><line x1="0" y1="216" x2="1200" y2="216"/>
-  <line x1="600" y1="180" x2="600" y2="220"/><line x1="600" y1="180" x2="380" y2="220"/><line x1="600" y1="180" x2="820" y2="220"/><line x1="600" y1="180" x2="100" y2="220"/><line x1="600" y1="180" x2="1100" y2="220"/></g>
-  <line x1="0" y1="180" x2="1200" y2="180" stroke="#AB0E1E" stroke-width="2" filter="url(#glow)"/>
-  <g fill="none" stroke="#76848F" stroke-width="2"><path d="M20 46 V20 H46"/><path d="M1154 20 H1180 V46"/></g>
-  <path d="M1150 1 L1199 50" stroke="#AB0E1E" stroke-width="3"/>
-  <text class="m" x="60" y="42" font-size="12" fill="#76848F" letter-spacing="2">ANDERSEN-LABS / [01] AUTOMATION</text>
-  <text class="m" x="60" y="106" font-size="44" font-weight="800" fill="#FFFFFF" letter-spacing="5">SCRIPTS-SUPPORT-CX</text>
-  <rect class="blink" x="60" y="118" width="34" height="5" fill="#AB0E1E"/>
-  <text class="m" x="60" y="152" font-size="16" fill="#A3AAAE">↳ M365, Outlook, OneDrive, Teams, Office, ESET, iManage</text>
-  <text class="m" x="1140" y="152" font-size="13" fill="#76848F" text-anchor="end" letter-spacing="1">PowerShell 5.1 · 7</text>
-  <rect width="1200" height="220" fill="url(#scan)"/>
+  <rect width="1200" height="200" fill="url(#bg)"/><rect width="1200" height="200" fill="url(#grid)"/>
+  <g transform="translate(56,46) scale(0.9230769230769231)">
+    <rect width="104" height="104" fill="#0E151D" fill-opacity=".6" stroke="#AB0E1E" stroke-width="2" filter="url(#glow)"/>
+    <path d="M0 20 V0 H20 M84 0 H104 V20 M104 84 V104 H84 M20 104 H0 V84" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
+    <text x="52" y="71" font-family="Arial,'Helvetica Neue',Helvetica,sans-serif" font-size="56" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+    <rect x="34" y="80" width="36" height="4" fill="#AB0E1E"/></g>
+  <text x="184" y="66" font-family="Arial,'Helvetica Neue',Helvetica,sans-serif" font-size="13" font-weight="700" fill="#76848F" letter-spacing="3">ANDERSEN LABS · AUTOMATION</text>
+  <text x="182" y="118" font-family="Arial,'Helvetica Neue',Helvetica,sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">SCRIPTS-SUPPORT_CX</text>
+  <text x="184" y="150" font-family="Arial,'Helvetica Neue',Helvetica,sans-serif" font-size="18" fill="#A3AAAE">Scripts for M365, Outlook, OneDrive, Teams, Office, ESET and iManage</text>
+  <text x="1144" y="150" font-family="'Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace" font-size="14" fill="#76848F" text-anchor="end">PowerShell 5.1 · 7</text>
+  <path d="M1152 0 H1200 V48 Z" fill="#AB0E1E"/>
+  <rect x="0.0" y="194" width="80.0" height="6" fill="#AB0E1E"/><rect x="80.0" y="194" width="80.0" height="6" fill="#76848F"/><rect x="160.0" y="194" width="80.0" height="6" fill="#A3AAAE"/><rect x="240.0" y="194" width="80.0" height="6" fill="#D0D3D4"/>
 </svg>

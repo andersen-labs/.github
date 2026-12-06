@@ -1,6 +1,2 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24">
-  <style>.r{animation:m 5s linear infinite}@keyframes m{from{transform:translateX(-200px)}to{transform:translateX(1200px)}}</style>
-  <line x1="0" y1="12" x2="1200" y2="12" stroke="#243444" stroke-width="2"/>
-  <rect class="r" x="0" y="10" width="200" height="4" fill="#AB0E1E"/>
-  <rect x="590" y="6" width="12" height="12" fill="#0A0F15" stroke="#AB0E1E" stroke-width="2" transform="rotate(45 596 12)"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="16" viewBox="0 0 1200 16">
+  <line x1="0" y1="8" x2="1200" y2="8" stroke="#2E4154" stroke-width="1.5"/><rect x="520.0" y="6" width="40.0" height="4" fill="#AB0E1E"/><rect x="560.0" y="6" width="40.0" height="4" fill="#76848F"/><rect x="600.0" y="6" width="40.0" height="4" fill="#A3AAAE"/><rect x="640.0" y="6" width="40.0" height="4" fill="#D0D3D4"/></svg>
