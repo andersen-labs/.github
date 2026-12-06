@@ -9,4 +9,4 @@
     @keyframes g2{0%,90%,100%{transform:translate(0,0)}92%{transform:translate(4px,-1px)}95%{transform:translate(-3px,1px)}}</style>
     <filter id="glow" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <line x1="0" y1="8" x2="1200" y2="8" stroke="#2E4154" stroke-width="1.5"/><rect x="0" y="7.25" width="1200" height="1.5" fill="#AB0E1E" opacity=".55"/><rect x="-240" y="6.5" width="240" height="3" fill="url(#sweep)" filter="url(#glow)"><animate attributeName="x" from="-240" to="1200" dur="5s" repeatCount="indefinite"/></rect></svg>
+  <line x1="0" y1="8" x2="1200" y2="8" stroke="#2E4154" stroke-width="1.5"/></svg>
