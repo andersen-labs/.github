@@ -1,12 +1,12 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Andersen Labs"></p>
+<p align="center"><img src="assets/banner.svg?v=2" width="100%" alt="Andersen Labs"></p>
 
 <p align="center">
-  <img src="assets/automation.svg" width="32%" alt="Automation">
-  <img src="assets/cybersecurity.svg" width="32%" alt="Cybersecurity">
-  <img src="assets/tooling.svg" width="32%" alt="Tooling">
+  <img src="assets/automation.svg?v=2" width="32%" alt="Automation">
+  <img src="assets/cybersecurity.svg?v=2" width="32%" alt="Cybersecurity">
+  <img src="assets/tooling.svg?v=2" width="32%" alt="Tooling">
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="100%"></p>
+<p align="center"><img src="assets/divider.svg?v=2" width="100%"></p>
 
 <p align="center">
   <code>PowerShell</code> · <code>Microsoft Graph</code> · <code>Defender XDR</code> · <code>KQL</code> · <code>Power Automate</code> · <code>C#</code> · <code>Python</code>
