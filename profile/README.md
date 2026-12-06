@@ -1,14 +1,17 @@
-# Andersen Labs
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Andersen Labs"></p>
 
-IT engineering at Andersen Spain
+<p align="center">
+  <img src="assets/automation.svg" width="32%" alt="Automation">
+  <img src="assets/cybersecurity.svg" width="32%" alt="Cybersecurity">
+  <img src="assets/tooling.svg" width="32%" alt="Tooling">
+</p>
 
-`Automation` · `Cybersecurity` · `Tooling`
+<p align="center"><img src="assets/divider.svg" width="100%"></p>
 
-↳ Azure, Microsoft 365, orchestration  
-↳ Detection, response, hardening  
-↳ Internal tools for IT support
+<p align="center">
+  <code>PowerShell</code> · <code>Microsoft Graph</code> · <code>Defender XDR</code> · <code>KQL</code> · <code>Power Automate</code> · <code>C#</code> · <code>Python</code>
+</p>
 
----
-
-↗ [es.Andersen.com](https://es.Andersen.com)  
-↗ [Security](https://github.com/andersen-labs/.github/blob/main/SECURITY.md)
+<p align="center">
+  ↗ <a href="https://es.Andersen.com">es.Andersen.com</a> &nbsp;·&nbsp; ↗ <a href="https://github.com/andersen-labs/.github/blob/main/SECURITY.md">Security</a> &nbsp;·&nbsp; ↗ <a href="https://github.com/andersen-labs/.github/blob/main/CONTRIBUTING.md">Contributing</a>
+</p>

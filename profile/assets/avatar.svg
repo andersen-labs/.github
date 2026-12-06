@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#1A2633"/><stop offset="1" stop-color="#0A0F15"/></radialGradient>
+    <pattern id="scan" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="2" fill="#FFFFFF" opacity=".03"/></pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="floor"><rect x="0" y="800" width="1024" height="224"/></clipPath>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <g clip-path="url(#floor)" stroke="#AB0E1E" stroke-opacity=".4" stroke-width="3">
+    <line x1="0" y1="820" x2="1024" y2="820"/><line x1="0" y1="855" x2="1024" y2="855"/><line x1="0" y1="905" x2="1024" y2="905"/><line x1="0" y1="975" x2="1024" y2="975"/>
+    <line x1="512" y1="800" x2="512" y2="1024"/><line x1="512" y1="800" x2="300" y2="1024"/><line x1="512" y1="800" x2="724" y2="1024"/>
+    <line x1="512" y1="800" x2="60" y2="1024"/><line x1="512" y1="800" x2="964" y2="1024"/><line x1="512" y1="800" x2="-300" y2="1024"/><line x1="512" y1="800" x2="1324" y2="1024"/>
+  </g>
+  <line x1="0" y1="800" x2="1024" y2="800" stroke="#AB0E1E" stroke-width="5" filter="url(#glow)"/>
+  <rect x="232" y="172" width="560" height="560" fill="none" stroke="#AB0E1E" stroke-width="8" filter="url(#glow)"/>
+  <path d="M232 272 V172 H332 M692 172 H792 V272 M792 632 V732 H692 M332 732 H232 V632" fill="none" stroke="#FFFFFF" stroke-width="18"/>
+  <text x="512" y="530" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="250" font-weight="800" fill="#FFFFFF" text-anchor="middle">&gt;A</text>
+  <rect x="590" y="580" width="120" height="26" fill="#AB0E1E" filter="url(#glow)"/>
+  <rect width="1024" height="1024" fill="url(#scan)"/>
+</svg>
