@@ -1,0 +1,22 @@
+name: Fallo
+description: Algo no funciona como debería
+labels: ["fallo"]
+body:
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué pasa
+      description: Comportamiento actual y el esperado
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducirlo
+    validations:
+      required: true
+  - type: textarea
+    id: entorno
+    attributes:
+      label: Entorno
+      description: Equipo, versión, sistema. Sin datos personales ni secretos
