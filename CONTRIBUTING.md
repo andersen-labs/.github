@@ -22,6 +22,6 @@
 
 ## Naming
 
-`auto-` · `cyber-` · `tool-` + lowercase name
+`auto-` · `cyber-` · `tool-` · `infra-` + lowercase name
 
-`auto-offboarding` · `cyber-hunting-kql` · `tool-printdeploy`
+`auto-offboarding` · `cyber-hunting-kql` · `tool-printdeploy` · `infra-dc-health`
