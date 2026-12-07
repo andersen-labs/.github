@@ -18,6 +18,6 @@ body:
     id: area
     attributes:
       label: Area
-      options: [Automation, Cybersecurity, Tooling, Other]
+      options: [Automation, Cybersecurity, Tooling, Infrastructure, Other]
     validations:
       required: true
