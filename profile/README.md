@@ -1,10 +1,10 @@
-<p align="center"><img src="assets/banner.svg?v=3" width="100%" alt="Andersen Labs"></p>
+<p align="center"><img src="assets/banner.svg?v=4" width="100%" alt="Andersen Labs"></p>
 
 <p align="center">
-  <img src="assets/tile-automation.svg" width="22%" alt="Automation">
-  <img src="assets/tile-cybersecurity.svg" width="22%" alt="Cybersecurity">
-  <img src="assets/tile-tooling.svg" width="22%" alt="Tooling">
-  <img src="assets/tile-infrastructure.svg" width="22%" alt="Infrastructure">
+  <img src="assets/tile-automation.svg?v=2" width="22%" alt="Automation">
+  <img src="assets/tile-cybersecurity.svg?v=2" width="22%" alt="Cybersecurity">
+  <img src="assets/tile-tooling.svg?v=2" width="22%" alt="Tooling">
+  <img src="assets/tile-infrastructure.svg?v=2" width="22%" alt="Infrastructure">
 </p>
 
 <p align="center"><img src="assets/divider.svg?v=4" width="100%"></p>
