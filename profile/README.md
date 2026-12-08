@@ -7,7 +7,7 @@
   <img src="assets/tile-infrastructure.svg?v=3" width="22%" alt="Infrastructure">
 </p>
 
-<p align="center"><img src="assets/divider.svg?v=4" width="100%"></p>
+<p align="center"><img src="assets/ops.svg?v=2" width="100%" alt="Issue → Branch → Validation → PR → Deploy · No secrets · Dry-run + rollback · Review before merge"></p>
 
 <p align="center">
   <code>PowerShell</code> · <code>Microsoft Graph</code> · <code>Defender XDR</code> · <code>KQL</code> · <code>Power Automate</code> · <code>C#</code> · <code>Python</code>
